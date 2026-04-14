@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Withdrawal Validation</title>
+    <link rel="stylesheet" href="css/index.css">
+        <style>
+                body {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(img/Multimedia\ \(3\).jpg);
+                    background-size: cover;
+                    background-position: center center;
+                    z-index: -1;
+                    background-attachment: fixed;
+                }
+            </style>
+</head>
+<body>
+    <form>
+        <h1>Banking Withdrawal Validation</h1>
+        <label for="balance">Enter the balance</label>
+        <input id="balance"  type="number" placeholder="$">
+ 
+         <label for="withdrawal">Enter the amount to withdraw</label>
+        <input id="withdrawal" type="number" placeholder="$">
+    
+ 
+        <button type="button" onclick="withdrawalValid()">Calculate</button>
+ 
+        <p id="withdrawalValid"></p>
+    </form>
+    <script src="js/Ticket_2.js"></script>
+</body>
+</html>
